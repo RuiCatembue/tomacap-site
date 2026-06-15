@@ -2,7 +2,7 @@ export default function Navbar() {
   return (
     <nav className="flex jutify-betewen items-center px 8 py.6 border-zinc-800">
         <img
-        src="/images/logo.jpg"
+        src="/Images/logo.jpg"
         alt="TOMA CAP"
         className="h-12 w-auto"
         ></img>
