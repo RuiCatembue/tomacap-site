@@ -1,6 +1,6 @@
 export default function Navbar() {
   return (
-    <nav className="flex jutify-betewen items-center px 8 py.6 border-zinc-800">
+    <nav className="flex justify-between items-center px-8 py-6 border-b border-zinc-800">
         <img
         src="/Images/logo.jpg"
         alt="TOMA CAP"
@@ -13,7 +13,7 @@ export default function Navbar() {
           <a href="/About">About</a>
           <a
           href="https://www.instagram.com/tomacap_/"
-          target="blank"
+          target="_blank"
           rel="noreferrer"
           >
             Instagram
